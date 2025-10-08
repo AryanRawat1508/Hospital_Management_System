@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - CuraCore</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+
+    <nav class="sidebar">
+        <div class="logo-sidebar">
+            <i class="fas fa-hand-holding-medical"></i>
+            <h2>CuraCore</h2>
+        </div>
+        <ul>
+            <li class="active"><a href="#"><i class="fas fa-th-large"></i><span>Dashboard</span></a></li>
+            <li><a href="#"><i class="fas fa-user-md"></i><span>Doctors</span></a></li>
+            <li><a href="#"><i class="fas fa-user-injured"></i><span>Patients</span></a></li>
+            <li><a href="#"><i class="fas fa-calendar-alt"></i><span>Appointments</span></a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <a href="index.html" class="logout-link"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <header>
+            <div class="header-title">
+                <h1>Admin Dashboard</h1>
+                <p>Welcome back, Administrator!</p>
+            </div>
+            <div class="user-wrapper">
+                <img src="https://i.pravatar.cc/40?u=admin" alt="Admin" width="40" height="40">
+                <div>
+                    <h4>Admin User</h4>
+                    <small>Super Admin</small>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="cards">
+                <div class="card-single">
+                    <div>
+                        <h2>15</h2>
+                        <span>Total Doctors</span>
+                    </div>
+                    <div>
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                </div>
+                <div class="card-single">
+                    <div>
+                        <h2>320</h2>
+                        <span>Total Patients</span>
+                    </div>
+                    <div>
+                        <i class="fas fa-user-injured"></i>
+                    </div>
+                </div>
+                <div class="card-single">
+                    <div>
+                        <h2>25</h2>
+                        <span>Appointments Today</span>

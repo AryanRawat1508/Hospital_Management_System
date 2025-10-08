@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "password123",
+      "role": "admin"
+    },
+    {
+      "username": "doctor_sharma",
+      "password": "password123",
+      "role": "doctor"
+    },
+    {
+      "username": "patient_kumar",
+      "password": "password123",
+      "role": "patient"
+    }
+  ]
+}
